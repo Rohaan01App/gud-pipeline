@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-29",
+  "stories": {
+    "nature": {
+      "id": "cde1e90c6eee6a12f0a1",
+      "cluster": "nature",
+      "headline": "Cumbrian couple rewilds inherited farm over 30 years",
+      "tease": "A family farm is slowly being transformed into a haven for wildlife.",
+      "summary": "Jessie and Joe Roper have committed their inherited Cumbrian farm to a 30-year nature recovery plan, using grazing cattle and traditional hay cuts to restore habitats across the 80-acre site. Jessie grew up on the farm but had little farming experience; when her father died suddenly in 2023, she and Joe moved back rather than sell. Rather than farm traditionally, they partnered with biodiversity organisation Environment Bank, which pays them through lease payments and land management work. The arrangement gives them guaranteed income for three decades, a security they say ordinary farming, with its unpredictable weather and yields, couldn't offer.",
+      "deeper": "When Jessie Roper's father died suddenly, she and her husband Joe faced a choice: sell the family farm, or take it on themselves, despite neither having run one before. They chose to keep it, but not as a traditional dairy and beef operation. Instead, they're letting an organisation called Environment Bank help turn the 80 acres into a long-term wildlife project, using cattle grazing and old-fashioned hay cutting to bring back habitats that farming had squeezed out.\n\nWhat makes this work isn't just good intentions. Environment Bank pays the Ropers for managing the land this way, giving them thirty years of steady income instead of the boom-and-bust of relying on weather-dependent harvests. After a brutal first winter with flooded cellars and a broken tractor, that stability mattered.\n\nOther farmers nearby were sceptical, and Jessie says they've felt like the local guinea pigs. But Joe believes her father, who loved nature, would have approved. It's a quiet kind of tribute: keeping the land in the family by changing what it's for, and betting that letting it go a little wild might be the more lasting choice.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02371-1",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02379-7",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260804034634.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02445-0",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "b0ef32c96a1c6a507410",
+      "cluster": "discovery",
+      "headline": "Seismic sensors show promise for hurricane intensity forecasts",
+      "tease": "Stanford researchers repurpose earthquake instruments to help predict how hurricanes strengthen.",
+      "summary": "Stanford researchers have found that seismic sensors built to study earthquakes can also pick up key signals about hurricanes. The instruments capture details about storms that help meteorologists understand how they are likely to change and grow stronger. Hurricane intensity has long been hard to predict, so a new source of data is useful. By tapping into networks already in place for earthquake monitoring, scientists gain another way to track storms as they develop, without needing to build new infrastructure from scratch.",
+      "deeper": "Earthquake sensors sit quietly in the ground, listening for tremors. It turns out they pick up more than that. Stanford researchers found these instruments also register signals tied to hurricanes, information that can help forecasters understand how a storm is likely to change as it moves.\n\nPredicting how strong a hurricane will get, not just where it will go, has always been one of the trickier parts of forecasting. This finding offers a new angle: sensor networks already built and maintained for earthquake research turn out to double as storm watchers.\n\nThe appeal is practical. These seismic networks already exist, spread across many locations, quietly recording data all the time. Rather than requiring new equipment, forecasters could potentially draw on information that is already being collected for a different purpose. It's an example of scientists finding unexpected value in existing tools, using data gathered for one kind of disaster to better understand another.",
+      "scene": "vial",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/07/260729010705.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-social-vulnerability-evolve-tropical-cyclone.html",
+          "tier": 1
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/amazon-canopy-bridges-enable-15000-wildlife-crossings-without-a-single-roadkill/",
+          "tier": 2
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-earthquake-sensors-hurricanes.html",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        6.0,
+        7.0,
+        9.5,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "a5f997f50d65a89e8d1c",
+      "cluster": "progress",
+      "headline": "Malaysia bans all electronic waste imports",
+      "tease": "Malaysia closes its borders to toxic e-waste, targeting illegal recycling and smuggling networks.",
+      "summary": "Malaysia has banned all imports of electronic waste, closing off a major route for the world's hazardous electronic scrap. The rule, in force since April 2026, targets illegal recycling yards that used falsified paperwork to smuggle e-waste past customs. A joint task force called Op Green Shield has already inspected hundreds of containers and sent thousands of tons of waste back to its country of origin. Legal recyclers say the ban helps them too, since illegal operators had been undercutting them by cherry-picking valuable scrap from imported loads. The move gives Malaysia room to focus on handling its own waste responsibly.",
+      "deeper": "For years, shipping containers labeled as ordinary raw materials arrived in Malaysia packed with old electronics instead. Illegal yards would strip them down, often by burning off the plastic to get at valuable metals inside \u2014 a process that releases mercury, cadmium and lead into the air. People living near Port Klang described the smell as bad enough to make breathing difficult.\n\nMalaysia's new law simply says no more: no e-waste imports, period. A task force called Op Green Shield is now checking containers and sending illegal shipments back where they came from. It's not easy work \u2014 the port handles millions of containers a year, and smugglers are practiced at faking paperwork.\n\nOne complication: the United States, a major source of e-waste, hasn't signed the international treaty meant to govern this kind of trade, so it faces no obligation to stop the flow at its end. That leaves Malaysia doing the enforcement alone.\n\nStill, local recyclers see a real upside. One recycling founder said the ban lets legal businesses compete fairly and lets the country focus on cleaning up its own waste instead of absorbing everyone else's.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-nature-isnt-size.html",
+          "tier": 1
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/malaysia-implements-total-e-waste-import-ban-to-curb-toxic-trade/",
+          "tier": 2
+        },
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2582815-at-what-point-does-my-family-tree-stop-doubling-and-start-decreasing/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/2026/08/how-social-media-and-parrotfish-poop-are-protecting-the-maldives/",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        7.5,
+        7.5,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "b363176d1a5aa110862d",
+      "cluster": "animals",
+      "headline": "Georgia Beaches Record Highest Loggerhead Turtle Nest Count in 37 Years",
+      "tease": "Decades of conservation work are paying off for threatened loggerhead sea turtles.",
+      "summary": "Loggerhead sea turtles nesting on Georgia's beaches have just set a new record: more than 4,110 nests this year, the most since counting began in 1989. Georgia's Department of Natural Resources calls it a slow but steady rebound for a species listed as threatened since 1978. Daily patrols by volunteers, researchers, and staff who mark and protect nests, along with 'turtle excluder' devices that keep the animals out of shrimp trawler nets since 1990, have helped nest counts grow about 4% a year since the early 1990s. The count has nearly doubled the original recovery goal for the species.",
+      "deeper": "Loggerheads are slow, patient animals, so any comeback takes decades to show up. Females don't lay their first eggs until they're 30 to 35 years old, so this year's record nests reflect protections put in place a generation ago. Each summer night, females haul themselves onto Georgia's barrier island beaches to bury about 100 eggs in the sand, then head back to sea. Volunteers and researchers with the Georgia Sea Turtle Cooperative walk those beaches at dawn every day, finding and protecting the nests. Shrimp boats now use devices that let turtles escape their nets, cutting down a major cause of death. The population still swings year to year, from a record low of 358 nests in 2004 to over 4,110 now. Officials expect numbers to level off for a while. But if protections stay in place, biologist Mark Dodd says nesting could eventually climb back to levels not seen in Georgia since the 1950s. It's a reminder that patient, unglamorous work, done daily for decades, can slowly turn a species' fortunes around.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/07/260731034204.htm",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260803080902.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-study-finds-it-where-you.html",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10830-y",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        8.0,
+        7.5,
+        8.5,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
