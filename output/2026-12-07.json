@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-07",
+  "stories": {
+    "nature": {
+      "id": "cde1e90c6eee6a12f0a1",
+      "cluster": "nature",
+      "headline": "Cumbrian couple rewilds inherited farm over 30 years",
+      "tease": "A family farm is slowly being transformed into a haven for wildlife.",
+      "summary": "Jessie and Joe Roper have committed their inherited Cumbrian farm to a 30-year nature recovery plan, using grazing cattle and traditional hay cuts to restore habitats across the 80-acre site. Jessie grew up on the farm but had little farming experience; when her father died suddenly in 2023, she and Joe moved back rather than sell. Rather than farm traditionally, they partnered with biodiversity organisation Environment Bank, which pays them through lease payments and land management work. The arrangement gives them guaranteed income for three decades, a security they say ordinary farming, with its unpredictable weather and yields, couldn't offer.",
+      "deeper": "When Jessie Roper's father died suddenly, she and her husband Joe faced a choice: sell the family farm, or take it on themselves, despite neither having run one before. They chose to keep it, but not as a traditional dairy and beef operation. Instead, they're letting an organisation called Environment Bank help turn the 80 acres into a long-term wildlife project, using cattle grazing and old-fashioned hay cutting to bring back habitats that farming had squeezed out.\n\nWhat makes this work isn't just good intentions. Environment Bank pays the Ropers for managing the land this way, giving them thirty years of steady income instead of the boom-and-bust of relying on weather-dependent harvests. After a brutal first winter with flooded cellars and a broken tractor, that stability mattered.\n\nOther farmers nearby were sceptical, and Jessie says they've felt like the local guinea pigs. But Joe believes her father, who loved nature, would have approved. It's a quiet kind of tribute: keeping the land in the family by changing what it's for, and betting that letting it go a little wild might be the more lasting choice.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02371-1",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02379-7",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260804034634.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02445-0",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "67fff5c8e0af06100f90",
+      "cluster": "discovery",
+      "headline": "AI agents uncover decades-old errors in scientific papers",
+      "tease": "Automated tools are quietly correcting mistakes buried in the scientific record for decades.",
+      "summary": "AI agents are now sifting through the scientific literature and catching errors that have sat unnoticed for decades. According to a Nature report, the technology is proving good at this kind of close checking work, finding faults in old papers and in reference databases that scientists rely on. Humans built these archives over many years, and small mistakes can hide in them for a long time simply because no one has the time to re-check everything. Having AI agents comb through this backlog means old errors are being caught and, presumably, corrected, making the shared record of science a little more trustworthy.",
+      "deeper": "Science depends on a huge pile of past papers and reference databases that researchers cite and build on. Nobody has time to re-read all of it looking for mistakes, so small errors can sit there for decades, quietly getting passed along in citations and follow-up work.\n\nWhat's new here is that AI agents are being set loose on this old material, checking it the way a very patient, very thorough colleague might. According to Nature's reporting, they're proving good at this kind of work \u2014 spotting faults in old papers and in the databases scientists use as reference points.\n\nIt's a fairly modest-sounding job, but it matters: getting the record straight means the next study built on top of that old paper starts from firmer ground. The source doesn't say how the errors are being fixed once found, or how widely this checking is being used yet \u2014 but the basic finding is encouraging. Some of the tedious housekeeping of science, the kind humans rarely get around to, can now get done.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02083-6",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02386-8",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260805082455.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02235-8",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.5,
+        7.5,
+        7.5,
+        9.5,
+        7.5
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "8a785ccf91ff469e69c5",
+      "cluster": "progress",
+      "headline": "Natural filter cleans polluted South African river for farming",
+      "tease": "A simple natural filter turns contaminated river water safe for growing food.",
+      "summary": "A natural filter is cleaning water from a heavily polluted South African river so it can be used to water food gardens. Instead of letting the water carry on to the sea untouched, the system draws it off and treats it using natural processes, bringing bacteria levels down enough for safe irrigation. It matters because millions of liters of polluted river water flow through South African rivers every day and go to waste. Turning even some of that water into a usable resource for growing food is a simple, practical fix with real value for communities nearby.",
+      "deeper": "The idea here is refreshingly simple: instead of treating polluted river water as a problem to be flushed out to sea, use nature itself to clean it up. This particular river had bacteria levels described as off the charts, but a natural filtering system has been set up to bring that down to a level safe enough for watering food gardens.\n\nIt's a small shift with a big point behind it. Right now, millions of liters of dirty water pass through South African rivers every day and simply disappear into the ocean, unused and untreated. That's a lot of water going to waste in places where clean water for growing food isn't always easy to come by.\n\nBy filtering the water naturally rather than relying on heavy industrial treatment, this approach offers a low-cost way to reclaim some of that flow for something useful \u2014 feeding people. It won't fix every polluted river, but it shows that even badly contaminated water doesn't have to be a dead end. Sometimes the cleanup can happen quietly, using processes already found in nature.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260802223417.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02022-5",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-pacific-islands-alarmed-trump-deep.html",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10806-y",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.5,
+        7.5,
+        7.5,
+        9.0,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "b363176d1a5aa110862d",
+      "cluster": "animals",
+      "headline": "Georgia Beaches Record Highest Loggerhead Turtle Nest Count in 37 Years",
+      "tease": "Decades of conservation work are paying off for threatened loggerhead sea turtles.",
+      "summary": "Loggerhead sea turtles nesting on Georgia's beaches have just set a new record: more than 4,110 nests this year, the most since counting began in 1989. Georgia's Department of Natural Resources calls it a slow but steady rebound for a species listed as threatened since 1978. Daily patrols by volunteers, researchers, and staff who mark and protect nests, along with 'turtle excluder' devices that keep the animals out of shrimp trawler nets since 1990, have helped nest counts grow about 4% a year since the early 1990s. The count has nearly doubled the original recovery goal for the species.",
+      "deeper": "Loggerheads are slow, patient animals, so any comeback takes decades to show up. Females don't lay their first eggs until they're 30 to 35 years old, so this year's record nests reflect protections put in place a generation ago. Each summer night, females haul themselves onto Georgia's barrier island beaches to bury about 100 eggs in the sand, then head back to sea. Volunteers and researchers with the Georgia Sea Turtle Cooperative walk those beaches at dawn every day, finding and protecting the nests. Shrimp boats now use devices that let turtles escape their nets, cutting down a major cause of death. The population still swings year to year, from a record low of 358 nests in 2004 to over 4,110 now. Officials expect numbers to level off for a while. But if protections stay in place, biologist Mark Dodd says nesting could eventually climb back to levels not seen in Georgia since the 1950s. It's a reminder that patient, unglamorous work, done daily for decades, can slowly turn a species' fortunes around.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/07/260731034204.htm",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260803080902.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-study-finds-it-where-you.html",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10830-y",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        8.0,
+        7.5,
+        8.5,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
