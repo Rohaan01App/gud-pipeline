@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-13",
+  "stories": {
+    "nature": {
+      "id": "32f0784bf6f7bb1ed419",
+      "cluster": "nature",
+      "headline": "Study finds primate conservation shields thousands of other species",
+      "tease": "Protecting primate habitats could serve as an efficient shortcut for saving broader biodiversity.",
+      "summary": "Protecting primates may be one of the most efficient ways to protect biodiversity overall, a new study finds. Researchers analyzed the habitats of 16 primate species in China's Yunnan province alongside 601 threatened and endemic animal species and 4,010 plant species. They found that designating just 30% of Yunnan as a primate conservation priority would protect about a third of the habitat for 86% of the animals and 72% of the plants studied \u2014 plus more than half the province's annual carbon storage. Because primates need large, healthy stretches of forest, saving space for them shelters countless other species too.",
+      "deeper": "Primates make good 'umbrella species' \u2014 protect enough forest for them, and you end up sheltering the whole neighborhood. Researchers mapped this out in China's Yunnan province, home to 16 primate species, and found that setting aside less than a third of the land for primates would cover a meaningful share of habitat for hundreds of other animals and thousands of plants, plus a large chunk of the region's carbon storage.\n\nIt's not just about geography. Primates disperse seeds by eating fruit and dropping it elsewhere, so they help keep forests regenerating. Conservationists say their decline is often an early warning sign \u2014 when primates vanish from a forest, it's usually already in trouble. They're also easier to raise money for than, say, a beetle or a fungus, since people care about charismatic animals.\n\nThis isn't a new idea \u2014 groups protecting gorillas in Congo and orangutans in Borneo and Sumatra have made similar arguments, estimating tens of thousands of species could benefit. Experts note the approach works well in practice; the real obstacles are political and human, not conceptual. Still, it's a reminder that saving one much-loved species can be a shortcut to saving many others.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-climaterelated-silent-coping-strategies.html",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-heatstroke-lions-japan-zoo.html",
+          "tier": 1
+        },
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2582834-tom-gauld/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/protecting-primates-could-protect-thousands-of-other-species-study-finds/",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        6.5,
+        6.0,
+        8.0,
+        9.0,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "d10d30663d526a947158",
+      "cluster": "discovery",
+      "headline": "Trial finds psilocybin eases treatment-resistant depression",
+      "tease": "A publicly funded study shows magic mushrooms may help when other treatments fail.",
+      "summary": "A single dose of psilocybin, the active compound in magic mushrooms, helped ease depression that had not responded to other treatments. In a trial led by King's College London, four in 10 people given the drug saw their symptoms go into remission within three weeks, compared with just 3% given a placebo. Both groups also received psychological support throughout. The improvement held up at six weeks. It's the first publicly funded trial of its kind, and researchers say it strengthens the case for larger studies testing psilocybin therapy in ordinary community settings rather than hospitals.",
+      "deeper": "Sixty people took part, all of them living with depression that hadn't budged after two other treatments. Half received a 25mg dose of psilocybin, half a placebo, and everyone got emotional support alongside it. The difference was striking: 40% of those on psilocybin were in remission within three weeks, against 3% on placebo, and that gap held six weeks on.\n\nOne patient described the experience as intense and painful, at one point picturing two people they'd lost, holding each other. They said it was hard, but it helped them finally sit with their feelings and understand their depression better.\n\nWhat stands out to researchers isn't just the drug itself, but where it can be given. The trial moved from a clinical research unit to an ordinary community mental health building, suggesting psilocybin therapy doesn't need a hospital ward, just a calm space and trained staff nearby. Professor James Rucker, who led the study, called it a step toward proving this could work in real-world settings. He was careful to note that not everyone responds the same way, and some of the improvement likely comes from factors beyond the drug. But the evidence, he said, is growing, and looking increasingly promising.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Smithsonian",
+          "url": "https://www.smithsonianmag.com/innovation/the-history-of-the-beach-read-from-19th-century-moral-debasement-to-booktok-180989238/",
+          "tier": 2
+        },
+        {
+          "name": "Positive News",
+          "url": "https://www.positive.news/society/will-regeneratively-grown-food-become-mainstream/",
+          "tier": 3
+        },
+        {
+          "name": "Independent Sci",
+          "url": "https://www.independent.co.uk/news/science/psychedelic-magic-mushroom-depression-cure-b3028420.html",
+          "tier": 2
+        },
+        {
+          "name": "Guardian World",
+          "url": "https://www.theguardian.com/business/2026/aug/07/uk-house-prices-flat-july-lloyds-affordability",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        7.0,
+        7.0,
+        7.5,
+        8.5,
+        7.5
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "1ca157de398c712d8fa5",
+      "cluster": "progress",
+      "headline": "Museum restores censored figure in Pieter de Hooch painting",
+      "tease": "Conservators uncover a hidden soldier erased from a 17th-century Dutch drinking scene.",
+      "summary": "A Dutch museum has painted a missing man back into a 17th-century painting. In Pieter de Hooch's A Man Smoking and a Woman Drinking in a Courtyard, someone long ago painted over a soldier who once sat at the table with two other figures, leaving just a man and a woman. The Mauritshuis museum in the Netherlands used an identical version of the painting, held in Washington, D.C., as a guide to restore the soldier exactly as de Hooch intended. The painting has been renamed Figures in a Courtyard, and now shows its original, livelier scene of a 17th-century drinking game.",
+      "deeper": "For centuries, this painting looked like a quiet moment between a man and a woman sharing a drink. But that wasn't the whole picture. Someone, long before 1833, painted over a third figure, a soldier, erasing him from the table entirely. Nobody knows exactly why. It might have been a wish to make the painting seem more valuable and unique, or perhaps just a wish to make the scene look more proper.\n\nThe fix relied on a stroke of luck: de Hooch had painted a nearly identical version of the same scene, kept in a museum in Washington, D.C., where the soldier was never removed. Conservators in the Netherlands used that painting as a map to guide the soldier's return.\n\nWith him back, the meaning of the scene shifts. What once looked like a woman simply enjoying a beer now reads as her taking her turn in a drinking game, watched by two men. It is a small change, a single figure, but it restores what the painter meant people to see, and gives back a bit of missing mischief to 350-year-old art.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-geological-evidence-role-agulhas-leakage.html",
+          "tier": 1
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/these-mice-live-on-volcano-summits-at-extreme-elevations-study-finds-how/",
+          "tier": 2
+        },
+        {
+          "name": "Ars Technica Sci",
+          "url": "https://arstechnica.com/science/2026/08/this-atlantic-hurricane-season-is-looking-like-a-dud-but-there-will-be-a-price-to-pay/",
+          "tier": 2
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/2026/08/from-radar-blobs-to-bird-species-ai-helps-transform-migration-tracking/",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        7.0,
+        6.0,
+        7.5,
+        9.5,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "acf5c2bda722a98db6a1",
+      "cluster": "animals",
+      "headline": "White-Tailed Sea Eagle Chick Fledges at Irish Wildlife Park",
+      "tease": "A century after vanishing from Ireland, this majestic raptor's comeback gains a new chick.",
+      "summary": "A white-tailed sea eagle chick has fledged at Fota Wildlife Park in County Cork, the park's first in more than a decade. The eaglet hatched in April to parents \u00c1ine and Tony, who staff say have taken well to raising Europe's largest eagle. The bird was once wiped out across Ireland by human persecution, absent for more than a century. Since 2007, Ireland's National Parks and Wildlife Service and partners have released over 200 sea eagles nationwide, and the population is now considered self-sustaining. This new chick may one day join a European breeding programme, extending its impact beyond Cork.",
+      "deeper": "White-tailed sea eagles used to be a common sight along Ireland's coast, until people hunted them out entirely. For more than a hundred years, the country had none. Then, starting in 2007, wildlife groups began releasing eagles brought over with help from Norwegian researchers, working alongside farmers and local communities who agreed to give the birds a chance. More than 200 eagles later, the population can now sustain itself without more releases.\n\nThis spring's chick, born to parents \u00c1ine and Tony at Fota Wildlife Park, is a small but telling piece of that story. Staff say the pair have handled parenthood well, no small feat given that eaglets need close to a pound of food a day and the adults' wingspans can top eight feet. The park has now bred six such chicks since 1991.\n\nStaff hope this youngster might eventually join a Europe-wide breeding program for endangered birds. It's a reminder that a species people once erased from a place can come back \u2014 not by accident, but because enough people decided it mattered and kept at it for decades.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260801042812.htm",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260803080904.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-unprecedented-biomass-loss-europe-forests.html",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10899-5",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        6.5,
+        7.5,
+        7.5,
+        9.5,
+        7.0
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
