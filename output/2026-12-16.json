@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-16",
+  "stories": {
+    "nature": {
+      "id": "68c673c245f9ba26baa8",
+      "cluster": "nature",
+      "headline": "Four Pacific nations plan connected network of marine reserves",
+      "tease": "Papua New Guinea, Vanuatu, Fiji, and Solomon Islands unite to protect a vast ocean corridor.",
+      "summary": "Four Melanesian nations \u2014 Papua New Guinea, Vanuatu, Fiji, and the Solomon Islands \u2014 are planning to link their marine reserves into one connected corridor across a stretch of the Pacific packed with coral, sharks, rays, dugongs, and whales. Papua New Guinea plans a no-take sanctuary near Manus roughly the size of Great Britain. Vanuatu has set aside a large protected zone around Torba Province, and Fiji aims to protect 15% of its waters by the end of 2026. Connecting these areas could safeguard migration routes and spawning grounds, and shared rules could make it harder for industrial fishing fleets to exploit gaps between separate reserves.",
+      "deeper": "The idea is simple: ocean life doesn't stay inside lines on a map. Fish, coral larvae, and whales move between reefs and across borders, so a protected area that stops at a national boundary only does half the job. By linking their reserves into one corridor, these four countries hope to protect entire pathways \u2014 not just isolated patches \u2014 through waters that hold an outsized share of the world's coral species.\n\nIt's an ambitious idea, but still mostly a plan on paper. The governments haven't yet released maps, boundaries, or details on how enforcement or funding will work. Some areas have far more capacity to monitor their waters than others, which could leave gaps for illegal fishing. And across Melanesia, coastal communities have managed their own fishing grounds for generations under customary rules \u2014 how that local authority fits into a regional system hasn't been decided.\n\nA regional environment agency is helping draft the legal framework, but for now this is a declaration of intent, not a working system. The next real test will be whether boundaries, rules, and enforcement get agreed on the ground.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-hungary-nuclear-heatwave-central-europe.html",
+          "tier": 1
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/four-pacific-nations-are-planning-one-of-the-worlds-largest-ocean-corridors/",
+          "tier": 2
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c75gvlrznzdo?at_medium=RSS&at_campaign=rss",
+          "tier": 2
+        },
+        {
+          "name": "Smithsonian",
+          "url": "https://www.smithsonianmag.com/science-nature/big-waves-meet-biodiversity-why-surfing-paradises-could-offer-a-key-opportunity-for-marine-conservation-180989119/",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        7.5,
+        7.0,
+        8.0,
+        8.5,
+        7.5
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "8318b9050d5a8da54d90",
+      "cluster": "discovery",
+      "headline": "Study confirms Darwin's suspicion about carnivorous plant digestion",
+      "tease": "Scientists finally settle a question Darwin himself couldn't solve about hungry plants.",
+      "summary": "Researchers have confirmed something Charles Darwin suspected but couldn't prove 150 years ago: that a group of alpine plants called saxifrages can trap and digest insects. Studying Saxifraga candelabrum in China, scientists found sticky hairs that catch small gnats while sparing larger, pollinator-friendly insects. They showed the plant's secretions contain digestive enzymes, traced nutrients from digested insects into the plant using a chemical tracer, and found shared genes with known carnivorous plants like sundews. Together, the evidence settles a question Darwin himself couldn't answer. Researchers now expect other saxifrage species, including the ones Darwin studied, may turn out to be carnivorous too.",
+      "deeper": "In 1875, Darwin noticed that some alpine plants called saxifrages seemed to catch insects, but his experiments couldn't prove they actually digested them. That question sat unanswered for over a century. Now a team studying a saxifrage species on a mountain in China has finally worked it out, using tools Darwin never had. They watched the plant's sticky hairs snag small gnats while letting bigger, useful pollinators go free. They tested the sticky secretion and found it breaks down insect bodies chemically. Then they fed the plants insects marked with a traceable form of nitrogen and watched those nutrients turn up inside the plant itself. Finally, they found the plant shares genes with confirmed carnivorous plants like sundews - genes involved in luring, digesting, and absorbing prey. One researcher, Doug Soltis, called it \"an amazing feeling\" to confirm a guess Darwin made so long ago. The team thinks this is likely just the start: many other saxifrage species have the same sticky hairs, and some of them, including the very plants Darwin examined, may turn out to be secret carnivores too.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/bangladesh-plans-to-plant-250-million-trees-keeping-them-alive-will-be-harder/",
+          "tier": 2
+        },
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2583122-darwin-proved-right-about-gnat-trapping-carnivorous-plant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/aug/05/unprecedented-images-may-explain-one-of-greatest-mysteries-of-the-sun",
+          "tier": 2
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c89n8940vq8o?at_medium=RSS&at_campaign=rss",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        8.0,
+        6.0,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "b1898fd1dce3bce904de",
+      "cluster": "progress",
+      "headline": "Australia sets $31.30 minimum wage for gig delivery drivers",
+      "tease": "A new industrial ruling gives delivery drivers guaranteed pay and injury insurance nationwide.",
+      "summary": "Delivery drivers across Australia will now earn a guaranteed minimum of $31.30 an hour, under new standards approved by the Fair Work Commission. The rules also require delivery platforms to provide personal accident insurance for workers, while keeping the flexibility gig work is known for. The change came after the Transport Workers' Union joined forces with DoorDash and UberEats to jointly request the protections, following years of talks. Officials and union leaders called the result \"world-leading,\" and it's expected to apply broadly across on-demand food, drink, and grocery delivery platforms, offering a safety net to hundreds of thousands of workers.",
+      "deeper": "For years, gig delivery work has meant unpredictable pay \u2014 riders and drivers might wait unpaid for a restaurant order, with no guarantee of a minimum wage or protection if they got hurt on the job. That's changing in Australia. Starting in August, delivery platforms must pay workers a guaranteed hourly rate, and organise insurance that covers them if they're injured while working.\n\nWhat makes this notable is how it came together: the union representing gig workers didn't fight the platforms alone in court \u2014 it worked with DoorDash and UberEats to jointly propose the new rules to the industrial umpire. Both sides gave a little. Workers are now called \"employee-like\" rather than full employees, and they'll need to insure their own vehicles against damage to others. In exchange, they get steady minimum pay and injury cover, without losing the flexibility to choose their own hours.\n\nIt's a rare case of a gig economy fight ending in a shared framework rather than a standoff. Officials are calling it a milestone, and it's likely to be watched closely elsewhere, since similar gig-work disputes are playing out in many countries.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2582737-climate-change-could-eliminate-malaria-from-west-and-central-africa/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Guardian Environ",
+          "url": "https://www.theguardian.com/environment/2026/aug/04/uk-plastic-waste-colonialism-recycling-exports-contaminating-water-crops-turkey",
+          "tier": 2
+        },
+        {
+          "name": "Guardian World",
+          "url": "https://www.theguardian.com/world/2026/aug/05/the-leipzig-drone-bomb-marks-a-dangerous-escalation-for-europe",
+          "tier": 2
+        },
+        {
+          "name": "Guardian World",
+          "url": "https://www.theguardian.com/world/2026/aug/06/ebola-virus-drc-mutating",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        8.0,
+        7.0,
+        8.0,
+        6.5,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "415920cee74a4ba67947",
+      "cluster": "animals",
+      "headline": "First white storks released into wild in Cornwall",
+      "tease": "Twenty-one storks take flight over Bodmin Moor after a long reintroduction effort.",
+      "summary": "Twenty-one white storks took flight over Bodmin Moor this week, the first to be released into the wild in Cornwall. Most had hatched there this year at the Cornwall Stork Project, based at Hamatethy farm, an organic farm that also runs rewilding schemes. The birds will spend a couple of months getting used to freedom before migrating south for winter, perhaps to Spain or Morocco. Because storks have a strong homing instinct, the project raised them in breeding aviaries on the moor so they will hopefully return there in a few years to nest and raise chicks of their own.",
+      "deeper": "Founder Yan Swiderski, a former fund manager turned farmer, had tears in his eyes watching the storks step out of their aviary and into the sky. He said storks can't simply be released anywhere, since they try to return to wherever they were born. So the project bred and raised chicks on Bodmin Moor itself, hoping the birds' homing instinct will one day bring them back to nest there.\n\nThe project follows a similar effort at Knepp estate in Sussex, running since 2016, and the Cornish birds may even migrate south alongside the Knepp storks. Natural England, while not opposing the releases, points out storks were never native breeding birds in England and says such projects aren't a priority for it.\n\nSwiderski sees the storks' value differently. He believes their real purpose is drawing people into caring about nature more broadly \u2014 healthy soil, organic farming, wetlands, and the insects and small mammals that depend on them. Watching one glide low over the trees, he admitted, \"I don't think I'll get tired of the sight of them.\"",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/was-this-heatwave-caused-by-climate-change-were-asking-the-wrong-question-288637",
+          "tier": 2
+        },
+        {
+          "name": "Guardian Environ",
+          "url": "https://www.theguardian.com/us-news/2026/aug/04/protesters-occupy-tree-us-mexico-border",
+          "tier": 2
+        },
+        {
+          "name": "Guardian World",
+          "url": "https://www.theguardian.com/world/2026/aug/06/starbucks-korea-raided-police-tank-day-campaign-gwangju-massacre",
+          "tier": 2
+        },
+        {
+          "name": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-32-of-2026/",
+          "tier": 3
+        }
+      ],
+      "scores": [
+        8.0,
+        7.0,
+        7.5,
+        9.5,
+        7.5
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
