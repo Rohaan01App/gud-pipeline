@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-18",
+  "stories": {
+    "nature": {
+      "id": "cde1e90c6eee6a12f0a1",
+      "cluster": "nature",
+      "headline": "Cumbrian couple rewilds inherited farm over 30 years",
+      "tease": "A family farm is slowly being transformed into a haven for wildlife.",
+      "summary": "Jessie and Joe Roper have committed their inherited Cumbrian farm to a 30-year nature recovery plan, using grazing cattle and traditional hay cuts to restore habitats across the 80-acre site. Jessie grew up on the farm but had little farming experience; when her father died suddenly in 2023, she and Joe moved back rather than sell. Rather than farm traditionally, they partnered with biodiversity organisation Environment Bank, which pays them through lease payments and land management work. The arrangement gives them guaranteed income for three decades, a security they say ordinary farming, with its unpredictable weather and yields, couldn't offer.",
+      "deeper": "When Jessie Roper's father died suddenly, she and her husband Joe faced a choice: sell the family farm, or take it on themselves, despite neither having run one before. They chose to keep it, but not as a traditional dairy and beef operation. Instead, they're letting an organisation called Environment Bank help turn the 80 acres into a long-term wildlife project, using cattle grazing and old-fashioned hay cutting to bring back habitats that farming had squeezed out.\n\nWhat makes this work isn't just good intentions. Environment Bank pays the Ropers for managing the land this way, giving them thirty years of steady income instead of the boom-and-bust of relying on weather-dependent harvests. After a brutal first winter with flooded cellars and a broken tractor, that stability mattered.\n\nOther farmers nearby were sceptical, and Jessie says they've felt like the local guinea pigs. But Joe believes her father, who loved nature, would have approved. It's a quiet kind of tribute: keeping the land in the family by changing what it's for, and betting that letting it go a little wild might be the more lasting choice.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02371-1",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02379-7",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260804034634.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02445-0",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "583d7e94f0d2ed1e5718",
+      "cluster": "discovery",
+      "headline": "New AI-physics model improves typhoon wave height forecasts",
+      "tease": "A hybrid model helps predict dangerous typhoon waves more accurately, aiding safety at sea.",
+      "summary": "Researchers in China have built a forecasting model that predicts typhoon wave heights more accurately, by pairing physics-based rules with AI trained on data. The new approach targets a known weak spot: current methods sometimes underestimate the biggest, most dangerous waves during typhoons. Those waves matter because they threaten ships, offshore platforms and coastal infrastructure across the northwest Pacific. By combining physics guidance with data-driven learning, the model aims to catch the extreme cases that older forecasts miss. Better predictions of wave height could help ships, platforms and coastal communities prepare before the worst waves arrive.",
+      "deeper": "Forecasting a typhoon's wind and rain is one thing. Forecasting the waves it kicks up is another, and it turns out to be trickier than expected \u2014 existing models tend to lowball the very biggest waves, the ones most likely to swamp a ship or damage an offshore rig.\n\nA team of researchers in China set out to fix that gap. Their idea was to stop treating physics and AI as separate tools and instead combine them: let known physical rules about how storms generate waves guide an AI system that also learns patterns from real data. Neither approach alone was catching the extremes reliably, but together they performed better.\n\nIt's a modest-sounding fix, but the stakes are real. The northwest Pacific sees frequent, powerful typhoons, and the ships, platforms, and coastal defenses in its path depend on accurate warnings to avoid the worst of what a typhoon can throw at them. A model that better anticipates the tallest waves gives everyone downstream \u2014 sailors, engineers, coastal planners \u2014 a clearer picture of what's actually coming, rather than an underestimate of it.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-hurricane-storm-surge-patterns.html",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-northwest-wildfires-spokane-neighborhoods.html",
+          "tier": 1
+        },
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2582842-twisteddoodles-2/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-coupled-ai-physics-typhoon-height.html",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.0,
+        7.0,
+        9.5,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "4abf28810b089f6d6445",
+      "cluster": "progress",
+      "headline": "England on track to eliminate hepatitis C",
+      "tease": "England nears a global first in wiping out a dangerous liver virus.",
+      "summary": "England is on track to become one of the first countries to eliminate hepatitis C, a liver virus that once went largely undiagnosed. Since 2015, more than 100,000 people have been diagnosed and treated, meeting the goal of reaching 80% of known cases. Deaths have fallen by 36% over the last decade. The progress comes from wider testing \u2014 in A&E, at GP surgeries, and through free home kits \u2014 combined with short courses of antiviral tablets that cure more than 95% of cases. Around 50,200 adults in England still live with hepatitis C, and health officials are urging those at risk to get tested.",
+      "deeper": "Hepatitis C is a quiet disease. It spreads through infected blood, often from shared needles, and many people carry it for years with no symptoms, unaware until it has already damaged their liver. That made it hard to fight \u2014 you can't treat what you haven't found.\n\nWhat's changed is where and how testing happens. Instead of waiting for people to seek out a GP, the NHS started offering tests in A&E, at GP registration, and through free kits people can order at home, no appointment needed. Once found, most cases can be cured with two to three months of tablets.\n\nPaul Eatwell, a 65-year-old grandfather from Blackburn, only learned he had it through a routine blood test. He didn't feel ill and struggled to believe the diagnosis. He's now among more than 100,000 people treated since 2015.\n\nEngland hasn't fully eliminated the virus yet \u2014 diagnosis rates and death reduction targets are close but not quite met. The Hepatitis C Trust calls it one of the most significant public health achievements in the country's history, with the finish line finally in sight.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2580566-will-a-new-kind-of-ai-that-understands-physical-reality-change-the-world-again/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Guardian Environ",
+          "url": "https://www.theguardian.com/global-development/2026/aug/05/peruvian-cardinal-historic-milestone-150m-lead-poisoning-settlement-1300-children",
+          "tier": 2
+        },
+        {
+          "name": "Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/aug/06/gambling-inducements-labor-coalition-greens-betting-companies",
+          "tier": 2
+        },
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/towns-beloved-santa-claus-delivers-a-very-special-present-to-someone-in-need-his-donated-kidney/",
+          "tier": 3
+        }
+      ],
+      "scores": [
+        8.0,
+        7.5,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "b363176d1a5aa110862d",
+      "cluster": "animals",
+      "headline": "Georgia Beaches Record Highest Loggerhead Turtle Nest Count in 37 Years",
+      "tease": "Decades of conservation work are paying off for threatened loggerhead sea turtles.",
+      "summary": "Loggerhead sea turtles nesting on Georgia's beaches have just set a new record: more than 4,110 nests this year, the most since counting began in 1989. Georgia's Department of Natural Resources calls it a slow but steady rebound for a species listed as threatened since 1978. Daily patrols by volunteers, researchers, and staff who mark and protect nests, along with 'turtle excluder' devices that keep the animals out of shrimp trawler nets since 1990, have helped nest counts grow about 4% a year since the early 1990s. The count has nearly doubled the original recovery goal for the species.",
+      "deeper": "Loggerheads are slow, patient animals, so any comeback takes decades to show up. Females don't lay their first eggs until they're 30 to 35 years old, so this year's record nests reflect protections put in place a generation ago. Each summer night, females haul themselves onto Georgia's barrier island beaches to bury about 100 eggs in the sand, then head back to sea. Volunteers and researchers with the Georgia Sea Turtle Cooperative walk those beaches at dawn every day, finding and protecting the nests. Shrimp boats now use devices that let turtles escape their nets, cutting down a major cause of death. The population still swings year to year, from a record low of 358 nests in 2004 to over 4,110 now. Officials expect numbers to level off for a while. But if protections stay in place, biologist Mark Dodd says nesting could eventually climb back to levels not seen in Georgia since the 1950s. It's a reminder that patient, unglamorous work, done daily for decades, can slowly turn a species' fortunes around.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/07/260731034204.htm",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260803080902.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-study-finds-it-where-you.html",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10830-y",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        8.0,
+        7.5,
+        8.5,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
