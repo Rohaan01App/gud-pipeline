@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-27",
+  "stories": {
+    "nature": {
+      "id": "cde1e90c6eee6a12f0a1",
+      "cluster": "nature",
+      "headline": "Cumbrian couple rewilds inherited farm over 30 years",
+      "tease": "A family farm is slowly being transformed into a haven for wildlife.",
+      "summary": "Jessie and Joe Roper have committed their inherited Cumbrian farm to a 30-year nature recovery plan, using grazing cattle and traditional hay cuts to restore habitats across the 80-acre site. Jessie grew up on the farm but had little farming experience; when her father died suddenly in 2023, she and Joe moved back rather than sell. Rather than farm traditionally, they partnered with biodiversity organisation Environment Bank, which pays them through lease payments and land management work. The arrangement gives them guaranteed income for three decades, a security they say ordinary farming, with its unpredictable weather and yields, couldn't offer.",
+      "deeper": "When Jessie Roper's father died suddenly, she and her husband Joe faced a choice: sell the family farm, or take it on themselves, despite neither having run one before. They chose to keep it, but not as a traditional dairy and beef operation. Instead, they're letting an organisation called Environment Bank help turn the 80 acres into a long-term wildlife project, using cattle grazing and old-fashioned hay cutting to bring back habitats that farming had squeezed out.\n\nWhat makes this work isn't just good intentions. Environment Bank pays the Ropers for managing the land this way, giving them thirty years of steady income instead of the boom-and-bust of relying on weather-dependent harvests. After a brutal first winter with flooded cellars and a broken tractor, that stability mattered.\n\nOther farmers nearby were sceptical, and Jessie says they've felt like the local guinea pigs. But Joe believes her father, who loved nature, would have approved. It's a quiet kind of tribute: keeping the land in the family by changing what it's for, and betting that letting it go a little wild might be the more lasting choice.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02371-1",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02379-7",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260804034634.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02445-0",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "b0ef32c96a1c6a507410",
+      "cluster": "discovery",
+      "headline": "Seismic sensors show promise for hurricane intensity forecasts",
+      "tease": "Stanford researchers repurpose earthquake instruments to help predict how hurricanes strengthen.",
+      "summary": "Stanford researchers have found that seismic sensors built to study earthquakes can also pick up key signals about hurricanes. The instruments capture details about storms that help meteorologists understand how they are likely to change and grow stronger. Hurricane intensity has long been hard to predict, so a new source of data is useful. By tapping into networks already in place for earthquake monitoring, scientists gain another way to track storms as they develop, without needing to build new infrastructure from scratch.",
+      "deeper": "Earthquake sensors sit quietly in the ground, listening for tremors. It turns out they pick up more than that. Stanford researchers found these instruments also register signals tied to hurricanes, information that can help forecasters understand how a storm is likely to change as it moves.\n\nPredicting how strong a hurricane will get, not just where it will go, has always been one of the trickier parts of forecasting. This finding offers a new angle: sensor networks already built and maintained for earthquake research turn out to double as storm watchers.\n\nThe appeal is practical. These seismic networks already exist, spread across many locations, quietly recording data all the time. Rather than requiring new equipment, forecasters could potentially draw on information that is already being collected for a different purpose. It's an example of scientists finding unexpected value in existing tools, using data gathered for one kind of disaster to better understand another.",
+      "scene": "vial",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/07/260729010705.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-social-vulnerability-evolve-tropical-cyclone.html",
+          "tier": 1
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/amazon-canopy-bridges-enable-15000-wildlife-crossings-without-a-single-roadkill/",
+          "tier": 2
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-earthquake-sensors-hurricanes.html",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        6.0,
+        7.0,
+        9.5,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "c57d650293c8a3079a8c",
+      "cluster": "progress",
+      "headline": "Study finds urban canals cool nearby areas during heatwaves",
+      "tease": "Researchers show how city waterways create natural relief from extreme heat.",
+      "summary": "Canals running through British and Irish cities cool the streets around them, new research shows, with the effect strongest exactly when it's needed most: during heatwaves. Researchers modelled 68 urban canals over a full year and found they lower nearby air temperatures by up to 20\u201350 metres from the banks, cooling by over 2\u00b0C during extreme heat. The canals do warm the air slightly at night, but only by about 0.2\u00b0C. Given that roughly 6.2 million people live within a 15-minute walk of a canal, this quiet cooling effect could matter for the comfort and health of a lot of city dwellers.",
+      "deeper": "Cities are full of canals left over from the Industrial Revolution, but nobody had really checked what they do to the air around them. So a team of researchers built a model tracking how canal water heats and cools through the seasons, and how that plays off the surrounding streets and buildings. The pattern that emerged: water absorbs heat slowly, so on hot days canals stay cooler than the pavement and buildings nearby, and that coolness spreads a short distance into the neighbourhood. The effect is small most of the year but grows sharply during heatwaves, exactly when people need relief. At night the canals give a little warmth back, though far less than they take away during the day. The researchers note this matters because so many people live, work, or simply walk near canals \u2014 hundreds of millions of visits are made to UK canals every year. It's a reminder that ordinary infrastructure built for other reasons, like moving goods two centuries ago, can still be quietly useful now, in a much hotter present.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02397-5",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02428-1",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260803080923.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10883-z",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        6.5,
+        6.0,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "4aa300f0d98c3cf09085",
+      "cluster": "animals",
+      "headline": "Palawan villagers organize to protect sea turtle nests",
+      "tease": "Local communities are teaming with researchers to give olive ridley hatchlings a fighting chance.",
+      "summary": "On a beach in Palawan, Philippines, villagers walk the sand every night to protect sea turtle nests. Working with the research group LAMAVE, patrollers guard nesting olive ridley turtles from dogs, photograph them for identification, then carefully move their eggs to safe hatcheries. Left alone, most nests would be lost to stray dogs or flooding tides. In the hatcheries, about three in four eggs hatch successfully. Some patrollers, like Jerald Mahusay, once played with turtle eggs as children and now lead the very patrols that protect them \u2014 a shift in one generation from harm to care.",
+      "deeper": "The idea here is simple: a beach that used to lose almost every turtle nest now saves most of them, because people decided to watch over it. Volunteers in Santo Ni\u00f1o walk more than eight kilometers of shoreline at night, shift after shift, looking for nesting turtles. When they find one, they shield her from roaming dogs, take her photo so they can recognize her later, and once she's finished, they gently move her eggs to a guarded hatchery in the sand.\n\nIt isn't a perfect fix \u2014 hatchery success rates run a bit below what undisturbed natural nests would achieve, and everyone involved knows it's a stopgap. Project leader Kalei Suza put it simply: they'd rather the turtles nest safely on their own, because \"mama knows best.\" The long-term hope is for the community to manage the threats \u2014 mainly dogs and development \u2014 well enough that turtles won't need rescuing at all. For now, though, people who grew up near this beach, some who once treated turtle eggs as toys, are the ones keeping the hatchlings alive.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/07/260729051540.htm",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-fuego-volcano-spews-ash-mud.html",
+          "tier": 1
+        },
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/on-a-philippine-beach-villagers-are-stepping-up-to-save-sea-turtle-nests/",
+          "tier": 2
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02289-8",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.5,
+        8.0,
+        7.0,
+        9.5,
+        8.0
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
