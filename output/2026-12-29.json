@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-29",
+  "stories": {
+    "nature": {
+      "id": "cde1e90c6eee6a12f0a1",
+      "cluster": "nature",
+      "headline": "Cumbrian couple rewilds inherited farm over 30 years",
+      "tease": "A family farm is slowly being transformed into a haven for wildlife.",
+      "summary": "Jessie and Joe Roper have committed their inherited Cumbrian farm to a 30-year nature recovery plan, using grazing cattle and traditional hay cuts to restore habitats across the 80-acre site. Jessie grew up on the farm but had little farming experience; when her father died suddenly in 2023, she and Joe moved back rather than sell. Rather than farm traditionally, they partnered with biodiversity organisation Environment Bank, which pays them through lease payments and land management work. The arrangement gives them guaranteed income for three decades, a security they say ordinary farming, with its unpredictable weather and yields, couldn't offer.",
+      "deeper": "When Jessie Roper's father died suddenly, she and her husband Joe faced a choice: sell the family farm, or take it on themselves, despite neither having run one before. They chose to keep it, but not as a traditional dairy and beef operation. Instead, they're letting an organisation called Environment Bank help turn the 80 acres into a long-term wildlife project, using cattle grazing and old-fashioned hay cutting to bring back habitats that farming had squeezed out.\n\nWhat makes this work isn't just good intentions. Environment Bank pays the Ropers for managing the land this way, giving them thirty years of steady income instead of the boom-and-bust of relying on weather-dependent harvests. After a brutal first winter with flooded cellars and a broken tractor, that stability mattered.\n\nOther farmers nearby were sceptical, and Jessie says they've felt like the local guinea pigs. But Joe believes her father, who loved nature, would have approved. It's a quiet kind of tribute: keeping the land in the family by changing what it's for, and betting that letting it go a little wild might be the more lasting choice.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02371-1",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02379-7",
+          "tier": 1
+        },
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260804034634.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02445-0",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "discovery": {
+      "id": "8318b9050d5a8da54d90",
+      "cluster": "discovery",
+      "headline": "Study confirms Darwin's suspicion about carnivorous plant digestion",
+      "tease": "Scientists finally settle a question Darwin himself couldn't solve about hungry plants.",
+      "summary": "Researchers have confirmed something Charles Darwin suspected but couldn't prove 150 years ago: that a group of alpine plants called saxifrages can trap and digest insects. Studying Saxifraga candelabrum in China, scientists found sticky hairs that catch small gnats while sparing larger, pollinator-friendly insects. They showed the plant's secretions contain digestive enzymes, traced nutrients from digested insects into the plant using a chemical tracer, and found shared genes with known carnivorous plants like sundews. Together, the evidence settles a question Darwin himself couldn't answer. Researchers now expect other saxifrage species, including the ones Darwin studied, may turn out to be carnivorous too.",
+      "deeper": "In 1875, Darwin noticed that some alpine plants called saxifrages seemed to catch insects, but his experiments couldn't prove they actually digested them. That question sat unanswered for over a century. Now a team studying a saxifrage species on a mountain in China has finally worked it out, using tools Darwin never had. They watched the plant's sticky hairs snag small gnats while letting bigger, useful pollinators go free. They tested the sticky secretion and found it breaks down insect bodies chemically. Then they fed the plants insects marked with a traceable form of nitrogen and watched those nutrients turn up inside the plant itself. Finally, they found the plant shares genes with confirmed carnivorous plants like sundews - genes involved in luring, digesting, and absorbing prey. One researcher, Doug Soltis, called it \"an amazing feeling\" to confirm a guess Darwin made so long ago. The team thinks this is likely just the start: many other saxifrage species have the same sticky hairs, and some of them, including the very plants Darwin examined, may turn out to be secret carnivores too.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/short-article/2026/08/bangladesh-plans-to-plant-250-million-trees-keeping-them-alive-will-be-harder/",
+          "tier": 2
+        },
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/article/2583122-darwin-proved-right-about-gnat-trapping-carnivorous-plant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "tier": 2
+        },
+        {
+          "name": "Guardian Science",
+          "url": "https://www.theguardian.com/science/2026/aug/05/unprecedented-images-may-explain-one-of-greatest-mysteries-of-the-sun",
+          "tier": 2
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c89n8940vq8o?at_medium=RSS&at_campaign=rss",
+          "tier": 2
+        }
+      ],
+      "scores": [
+        8.0,
+        6.0,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    },
+    "progress": {
+      "id": "d701af74cdadb2112bbe",
+      "cluster": "progress",
+      "headline": "Thermal drones help Kenyan farmers deter elephant crop raids",
+      "tease": "A quiet tech fix is easing decades-old conflict between farmers and elephants near Amboseli.",
+      "summary": "Farmers near Kenya's Amboseli National Park are using thermal drones to steer elephants away from their fields, cutting down on dangerous nighttime confrontations. The park has no perimeter fence, so elephants often wander into farmland, leading to crop damage and, in the past, retaliatory violence against the animals. Now conservation teams fly drones equipped with infrared sensors to spot elephants in the dark and gently guide them back toward the park, using the sound of the propellers to move herds along. In just two months this year, drones helped resolve dozens of incidents, and workers say retaliatory injuries and deaths have dropped.",
+      "deeper": "For years, farmers near Amboseli stayed up all night guarding their crops from elephants that wandered in from the unfenced park. One farmer, Dominic Mutua, described chasing elephants off his land in the dark, again and again.\n\nNow a small drone can do the job more safely. Fitted with thermal cameras, it can spot elephants at night even when they're hidden in darkness or thick bush. A pilot flies it just above or behind a herd, and the buzzing propellers \u2014 described by one farmer as sounding like a swarm of bees \u2014 are enough to nudge the elephants back toward the park instead of deeper into farmland.\n\nIt's a small technological fix for a very old problem: people and elephants sharing the same land, with elephants spending most of their time outside the park's boundaries. Drones don't replace fences or rangers, but conservationists say they add precision \u2014 letting teams find and move elephants before things escalate into damage or danger. Researchers caution that elephants can get used to drones over time, so the approach still needs care. But for farmers like Mutua, the drones already feel like real relief \u2014 a way to protect their crops without putting themselves or the elephants at risk.",
+      "scene": "kakapo",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "url": "https://www.sciencedaily.com/releases/2026/08/260802223417.htm",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02022-5",
+          "tier": 1
+        },
+        {
+          "name": "Phys.org Earth",
+          "url": "https://phys.org/news/2026-08-pacific-islands-alarmed-trump-deep.html",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/s41586-026-10806-y",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        7.0,
+        9.0,
+        8.0
+      ],
+      "evergreen": true
+    },
+    "animals": {
+      "id": "47d8ef99444ff87178cb",
+      "cluster": "animals",
+      "headline": "Detection dogs help scientists study rare, elusive species",
+      "tease": "Trained dogs sniff out scat, opening a window into secretive wildlife like black-footed cats and pangolins.",
+      "summary": "In South Africa's Karoo, two German Shorthaired Pointers named Lyka and Sebala are sniffing out scat from some of the region's hardest-to-study animals, including black-footed cats and Temminck's pangolins. Working with conservation biologist Michelle Schroeder, the dogs have found hundreds of samples in months, work that took a human researcher over a year to match on her own. Each scat carries genetic clues about an animal's sex, health, diet, and relationships to others nearby. That data is helping scientists estimate population sizes, track gene flow across the landscape, and even flag habitats worth protecting from development.",
+      "deeper": "Some animals are just hard to see. Black-footed cats hide in burrows by day and leave droppings almost anywhere, with no pattern to follow. Pangolins are nocturnal, camouflaged, and their droppings vanish within a day or two. So researchers turned to dogs, whose noses can pick up what humans simply can't.\n\nMichelle Schroeder's dogs, Lyka and Sebala, found in a few months what she'd spent over a year searching for alone. Each dropping they find holds what she calls \"nuggets of genetic data\" \u2014 enough to tell researchers an animal's sex, sometimes its identity, and how populations connect across the landscape. Early results from the Karoo suggest black-footed cats there still have healthy genetic diversity and can move freely between areas, though researchers caution this may not hold everywhere.\n\nThe same approach is helping protect riverine rabbits, too. When dogs and camera traps confirmed rabbits were living in land proposed for wind-energy projects, it gave conservationists solid evidence to push back on development in sensitive habitat.\n\nThe work isn't glamorous, and funding is tight \u2014 a pangolin tracking project stalled this year for lack of money. But for Schroeder and her colleagues, the dogs are more than tools. They're partners who, when the fieldwork ends, get to just be dogs again.",
+      "scene": "whale",
+      "sources": [
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02398-4",
+          "tier": 1
+        },
+        {
+          "name": "ESA",
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Total_solar_eclipse_how_to_watch_live_from_home",
+          "tier": 1
+        },
+        {
+          "name": "ESA",
+          "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Your_chance_to_run_software_in_deep_space_on_ESA_s_asteroid_mission",
+          "tier": 1
+        },
+        {
+          "name": "Nature News",
+          "url": "https://www.nature.com/articles/d41586-026-02429-0",
+          "tier": 1
+        }
+      ],
+      "scores": [
+        7.0,
+        7.5,
+        8.0,
+        9.5,
+        8.5
+      ],
+      "evergreen": true
+    }
+  },
+  "ledger": 119
+}
